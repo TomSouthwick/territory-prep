@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ----------------------------------------------------------------------------
+   Territory Prep: Bevel-inspired soft dark product UI.
+   Dark-first. Breathable spacing. Soft rose accent used sparingly.
+   Scores stay mono. No clinical eyebrow spam.
+---------------------------------------------------------------------------- */
+
+:root {
+  /* Light (secondary) */
+  --background: #f4f4f5;
+  --surface: #ffffff;
+  --surface-2: #ececee;
+  --border: #e4e4e7;
+  --border-strong: #d4d4d8;
+
+  --foreground: #09090b;
+  --muted: #52525b;
+  --muted-2: #a1a1aa;
+
+  --accent: #db2777;
+  --accent-dim: #fce7f3;
+  --accent-fg: #ffffff;
+
+  --good: #16a34a;
+  --warn: #a16207;
+  --bad: #dc2626;
+
+  --glow: rgba(219, 39, 119, 0.08);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html.dark {
+  --background: #0c0c0e;
+  --surface: #161618;
+  --surface-2: #1e1e22;
+  --border: #2a2a2e;
+  --border-strong: #3f3f46;
+
+  --foreground: #fafafa;
+  --muted: #a1a1aa;
+  --muted-2: #71717a;
+
+  --accent: #e879a8;
+  --accent-dim: #3b1f2e;
+  --accent-fg: #0c0c0e;
+
+  --good: #4ade80;
+  --warn: #fbbf24;
+  --bad: #f87171;
+
+  --glow: rgba(232, 121, 168, 0.12);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-2: var(--muted-2);
+  --color-accent: var(--accent);
+  --color-accent-dim: var(--accent-dim);
+  --color-accent-fg: var(--accent-fg);
+  --color-good: var(--good);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display",
+    "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+html {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Soft radial atmosphere behind the header / page */
+.page-glow {
+  background:
+    radial-gradient(
+      ellipse 80% 50% at 50% -10%,
+      var(--glow),
+      transparent 60%
+    ),
+    var(--background);
+}
+
+.tnum {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* Rare status label, not a section eyebrow system */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  border-radius: 9999px;
+  padding: 0.15rem 0.55rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.rule {
+  height: 1px;
+  background: var(--border);
+  border: 0;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.35s var(--ease-out) both;
+}
+
+.animate-fade-up-delay-1 {
+  animation: fade-up 0.35s var(--ease-out) 0.04s both;
+}
+.animate-fade-up-delay-2 {
+  animation: fade-up 0.35s var(--ease-out) 0.08s both;
+}
+.animate-fade-up-delay-3 {
+  animation: fade-up 0.35s var(--ease-out) 0.12s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-fade-up-delay-1,
+  .animate-fade-up-delay-2,
+  .animate-fade-up-delay-3 {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "sample-parloa",
+    "companyName": "Parloa",
+    "domain": "parloa.com",
+    "status": "ready",
+    "hqCountryCode": "DE",
+    "hqCountry": "Germany",
+    "inTerritory": true,
+    "brief": {
+      "hqCountryCode": "DE",
+      "hqCountry": "Germany",
+      "inTerritory": true,
+      "tier": 1,
+      "icpScore": 5,
+      "tierJustification": "Production voice AI platform whose customers include insurance and banking-adjacent enterprises with DORA/HIPAA/PCI/GDPR-heavy positioning.",
+      "snapshot": [
+        "Berlin HQ; enterprise voice AI platform live since ~2018.",
+        "Customers run production phone agents in high-stakes CX verticals.",
+        "Compliance certifications and regulated-industry positioning (DORA, PCI, GDPR, HIPAA-adjacent)."
+      ],
+      "whyNow": [
+        "Production agents at volume amplify silent quality drift.",
+        "Regulated customer base raises the cost of a bad live call."
+      ],
+      "openingAngle": [
+        "Continuous production QA for live agents serving regulated CX.",
+        "Catch regressions that only appear under real caller traffic."
+      ],
+      "discoveryQuestions": [
+        "How do customers catch voice agent regressions between releases?",
+        "What fails only on live calls that staging misses?",
+        "Who owns voice quality when a production agent breaks?"
+      ],
+      "objection": {
+        "likely": "We already test agents in-house before go-live.",
+        "angle": "Ask how they monitor after go-live, weekly."
+      },
+      "evidenceNotes": "Voice vendor with regulated customer base; Production-Critical Tier 1."
+    }
+  },
+  {
+    "id": "sample-cognigy",
+    "companyName": "Cognigy",
+    "domain": "cognigy.com",
+    "status": "ready",
+    "hqCountryCode": "DE",
+    "hqCountry": "Germany",
+    "inTerritory": true,
+    "brief": {
+      "hqCountryCode": "DE",
+      "hqCountry": "Germany",
+      "inTerritory": true,
+      "tier": 1,
+      "icpScore": 5,
+      "tierJustification": "Enterprise conversational AI with production voice; large EU CX base including regulated and brand-critical contact centers.",
+      "snapshot": [
+        "Düsseldorf HQ; enterprise conversational AI across chat and voice.",
+        "Installed base runs production agents in European contact centers.",
+        "Customers include high-volume and compliance-sensitive CX environments."
+      ],
+      "whyNow": [
+        "Voice channel maturity means more live traffic and regression risk.",
+        "Customers need ongoing eval beyond build-time testing."
+      ],
+      "openingAngle": [
+        "Production voice QA layer on top of Cognigy runtime.",
+        "Live-call failure visibility for EU enterprise accounts."
+      ],
+      "discoveryQuestions": [
+        "Do customers ask for better live-call quality visibility?",
+        "How do teams detect prompt or model regressions in production?",
+        "Is voice QA something you want in-product or partnered?"
+      ],
+      "objection": {
+        "likely": "Monitoring belongs inside our platform roadmap.",
+        "angle": "Position as specialized layer, not rip-and-replace."
+      },
+      "evidenceNotes": "EU voice platform with production + high-stakes CX; Tier 1."
+    }
+  },
+  {
+    "id": "sample-polyai",
+    "companyName": "PolyAI",
+    "domain": "poly.ai",
+    "status": "ready",
+    "hqCountryCode": "GB",
+    "hqCountry": "United Kingdom",
+    "inTerritory": true,
+    "brief": {
+      "hqCountryCode": "GB",
+      "hqCountry": "United Kingdom",
+      "inTerritory": true,
+      "tier": 1,
+      "icpScore": 5,
+      "tierJustification": "Production voice agents for enterprises in banking, travel, and retail where failed calls hit brand and compliance risk.",
+      "snapshot": [
+        "London HQ; enterprise voice agents for phone customer service.",
+        "Live deployments across banking, travel, and retail.",
+        "Quality failures land directly on brand and compliance risk."
+      ],
+      "whyNow": [
+        "Production phone agents at volume amplify silent quality drift.",
+        "Regulated and brand-critical verticals raise the cost of bad calls."
+      ],
+      "openingAngle": [
+        "Continuous production QA for live phone agents in regulated CX.",
+        "Catch regressions that only appear under real caller traffic."
+      ],
+      "discoveryQuestions": [
+        "How do you evaluate agent quality after each model or prompt change?",
+        "What edge cases only show up on live phone traffic?",
+        "Who signs off when a production agent fails a quality bar?"
+      ],
+      "objection": {
+        "likely": "We already run extensive internal evals and red teams.",
+        "angle": "Ask how evals map to continuous production monitoring."
+      },
+      "evidenceNotes": "UK enterprise production voice in high-stakes CX; Tier 1."
+    }
+  },
+  {
+    "id": "sample-pipedrive",
+    "companyName": "Pipedrive",
+    "domain": "pipedrive.com",
+    "status": "ready",
+    "hqCountryCode": "EE",
+    "hqCountry": "Estonia",
+    "inTerritory": true,
+    "brief": {
+      "hqCountryCode": "EE",
+      "hqCountry": "Estonia",
+      "inTerritory": true,
+      "tier": 3,
+      "icpScore": 2,
+      "tierJustification": "CRM core product; calling/voice is a feature, not a voice-agent platform.",
+      "snapshot": [
+        "Tallinn-rooted sales CRM used by SMBs and mid-market teams.",
+        "Offers caller / dialer-style features inside the CRM workflow.",
+        "Voice AI is not the core product or primary go-to-market."
+      ],
+      "whyNow": [
+        "Only worth a light touch if they deepen AI calling inside CRM.",
+        "Lower urgency than production-critical voice vendors."
+      ],
+      "openingAngle": [
+        "Ask whether AI calling is becoming a real product bet.",
+        "Quality angle only if phone volume is material for their users."
+      ],
+      "discoveryQuestions": [
+        "Is AI calling a roadmap priority or a side feature?",
+        "Do customers ask for call quality monitoring today?",
+        "Who would own voice quality if calling scaled inside Pipedrive?"
+      ],
+      "objection": {
+        "likely": "Voice is not a priority; we are a CRM company.",
+        "angle": "Park and reconnect if AI calling scales."
+      },
+      "evidenceNotes": "EU CRM with voice as feature; Tier 3 exploratory."
+    }
+  }
+]
